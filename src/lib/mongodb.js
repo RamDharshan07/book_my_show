@@ -1,6 +1,6 @@
 import mongoose from 'mongoose';
 
-const MONGODB_URI ='mongodb+srv://ramdharshan07_db_user:Qm0jCoPkDjk3cWeR@cluster0.dqvydcb.mongodb.net/bookmyshow?appName=Cluster0'
+const MONGODB_URI = process.env.MONGODB_URI
 //  'mongodb://localhost:27017/bookmyshow';
 
 async function connectToDatabase() {
